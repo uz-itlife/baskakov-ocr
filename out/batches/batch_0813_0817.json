@@ -1,0 +1,358 @@
+[
+  {
+    "headword": "мен",
+    "translation": "я"
+  },
+  {
+    "headword": "биз",
+    "translation": "мы"
+  },
+  {
+    "headword": "бизлер",
+    "translation": "мы"
+  },
+  {
+    "headword": "сен",
+    "translation": "ты"
+  },
+  {
+    "headword": "сиз",
+    "translation": "вы"
+  },
+  {
+    "headword": "сизлер",
+    "translation": "вы"
+  },
+  {
+    "headword": "сенлер",
+    "translation": "вы"
+  },
+  {
+    "headword": "ол",
+    "translation": "он"
+  },
+  {
+    "headword": "олар",
+    "translation": "они"
+  },
+  {
+    "headword": "өзим",
+    "translation": "я сам"
+  },
+  {
+    "headword": "өзиң",
+    "translation": "ты сам"
+  },
+  {
+    "headword": "өзи",
+    "translation": "он сам"
+  },
+  {
+    "headword": "өзимиз",
+    "translation": "мы сами"
+  },
+  {
+    "headword": "өзлеримиз",
+    "translation": "мы сами"
+  },
+  {
+    "headword": "өзиниз",
+    "translation": "вы сами"
+  },
+  {
+    "headword": "өзлериниз",
+    "translation": "вы сами"
+  },
+  {
+    "headword": "өзлери",
+    "translation": "они сами"
+  },
+  {
+    "headword": "меники",
+    "translation": "то, что принадлежит мне"
+  },
+  {
+    "headword": "сеники",
+    "translation": "то, что принадлежит тебе"
+  },
+  {
+    "headword": "оники",
+    "translation": "то, что принадлежит ему"
+  },
+  {
+    "headword": "бизики",
+    "translation": "то, что принадлежит нам"
+  },
+  {
+    "headword": "сизики",
+    "translation": "то, что принадлежит вам"
+  },
+  {
+    "headword": "оники",
+    "translation": "то, что принадлежит им"
+  },
+  {
+    "headword": "өзимдики",
+    "translation": "то, что принадлежит мне самому"
+  },
+  {
+    "headword": "өзиңдики",
+    "translation": "то, что принадлежит тебе самому"
+  },
+  {
+    "headword": "өзиники",
+    "translation": "то, что принадлежит ему самому"
+  },
+  {
+    "headword": "өзимиздики",
+    "translation": "то, что принадлежит нам самим"
+  },
+  {
+    "headword": "өзиниздики",
+    "translation": "то, что принадлежит вам самим"
+  },
+  {
+    "headword": "өзлериники",
+    "translation": "то, что принадлежит им самим"
+  },
+  {
+    "headword": "мениң",
+    "translation": "мой"
+  },
+  {
+    "headword": "сениң",
+    "translation": "твой"
+  },
+  {
+    "headword": "оның",
+    "translation": "его"
+  },
+  {
+    "headword": "бизиң",
+    "translation": "наш"
+  },
+  {
+    "headword": "бизлердиң",
+    "translation": "наш"
+  },
+  {
+    "headword": "сизиң",
+    "translation": "ваш"
+  },
+  {
+    "headword": "сизлердиң",
+    "translation": "ваш"
+  },
+  {
+    "headword": "олардың",
+    "translation": "их"
+  },
+  {
+    "headword": "өзимниң",
+    "translation": "мой собственный"
+  },
+  {
+    "headword": "өзиңниң",
+    "translation": "твой собственный"
+  },
+  {
+    "headword": "өзиниң",
+    "translation": "его собственный"
+  },
+  {
+    "headword": "өзимиздиң",
+    "translation": "наш собственный"
+  },
+  {
+    "headword": "өзиниздиң",
+    "translation": "ваш собственный"
+  },
+  {
+    "headword": "өзлериниң",
+    "translation": "их собственный"
+  },
+  {
+    "headword": "бул",
+    "translation": "этот"
+  },
+  {
+    "headword": "ол",
+    "translation": "тот"
+  },
+  {
+    "headword": "усы",
+    "translation": "этот самый, данный, имеющийся налицо"
+  },
+  {
+    "headword": "сол",
+    "translation": "тот самый, о котором была речь"
+  },
+  {
+    "headword": "мынау",
+    "translation": "вот этот, относящийся к этому, вот это"
+  },
+  {
+    "headword": "мына",
+    "translation": "вот этот, относящийся к этому, вот это"
+  },
+  {
+    "headword": "анау",
+    "translation": "вот тот, относящийся к тому, вон то"
+  },
+  {
+    "headword": "ана",
+    "translation": "вот тот, относящийся к тому, вон то"
+  },
+  {
+    "headword": "барлық",
+    "translation": "всё, все"
+  },
+  {
+    "headword": "бәри",
+    "translation": "всё, все"
+  },
+  {
+    "headword": "гүллән",
+    "translation": "все"
+  },
+  {
+    "headword": "пүткил",
+    "translation": "весь, вся, все"
+  },
+  {
+    "headword": "әммә",
+    "translation": "все"
+  },
+  {
+    "headword": "өңкей",
+    "translation": "всё, все"
+  },
+  {
+    "headword": "хэр",
+    "translation": "каждый"
+  },
+  {
+    "headword": "ким?",
+    "translation": "кто?"
+  },
+  {
+    "headword": "не?",
+    "translation": "что?"
+  },
+  {
+    "headword": "неше?",
+    "translation": "сколько?"
+  },
+  {
+    "headword": "қай?",
+    "translation": "какой?"
+  },
+  {
+    "headword": "қайсы?",
+    "translation": "который?"
+  },
+  {
+    "headword": "қандай?",
+    "translation": "какой?"
+  },
+  {
+    "headword": "қалай?",
+    "translation": "как?"
+  },
+  {
+    "headword": "қайда?",
+    "translation": "где?"
+  },
+  {
+    "headword": "қайдан?",
+    "translation": "откуда?"
+  },
+  {
+    "headword": "қанша?",
+    "translation": "сколько?"
+  },
+  {
+    "headword": "қашан?",
+    "translation": "когда?"
+  },
+  {
+    "headword": "қайтип",
+    "translation": "как, каким образом"
+  },
+  {
+    "headword": "бир ким",
+    "translation": "некий, кто-то, некто"
+  },
+  {
+    "headword": "бир киси",
+    "translation": "некий, кто-то, некто"
+  },
+  {
+    "headword": "биреу",
+    "translation": "некий, кто-то, некто"
+  },
+  {
+    "headword": "гейпара",
+    "translation": "некто, некоторый"
+  },
+  {
+    "headword": "бир нәрсе",
+    "translation": "нечто, что-то"
+  },
+  {
+    "headword": "бир неше",
+    "translation": "несколько"
+  },
+  {
+    "headword": "бир қанша",
+    "translation": "несколько"
+  },
+  {
+    "headword": "бир қашан",
+    "translation": "когда-то"
+  },
+  {
+    "headword": "қалай болса да",
+    "translation": "как бы то ни было"
+  },
+  {
+    "headword": "не болса да",
+    "translation": "что бы ни было"
+  },
+  {
+    "headword": "хеш ким",
+    "translation": "никто, никого"
+  },
+  {
+    "headword": "хеш нәрсе",
+    "translation": "ничто, ничего"
+  },
+  {
+    "headword": "бир де",
+    "translation": "ни одного, ничего"
+  },
+  {
+    "headword": "неше болса да",
+    "translation": "нисколько"
+  },
+  {
+    "headword": "хеш қайсы",
+    "translation": "никакой"
+  },
+  {
+    "headword": "хеш қандай",
+    "translation": "никакой"
+  },
+  {
+    "headword": "хеш қалай",
+    "translation": "никак"
+  },
+  {
+    "headword": "хеш қайда",
+    "translation": "нигде"
+  },
+  {
+    "headword": "хеш қашан",
+    "translation": "никогда"
+  }
+]

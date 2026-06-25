@@ -1,0 +1,8 @@
+.env
+pdfs/*.pdf
+out/pages/
+__pycache__/
+*.pyc
+*.log
+.agents/
+.claude/

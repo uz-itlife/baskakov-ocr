@@ -1,0 +1,6 @@
+google-genai
+numpy
+pytesseract
+pdf2image
+tqdm
+python-dotenv

@@ -1,0 +1,266 @@
+[
+  {
+    "headword": "ал-ма-й жат-ыр-ман",
+    "translation": "я не беру"
+  },
+  {
+    "headword": "ал-ма-й жат-ыр-саң",
+    "translation": "ты не берешь"
+  },
+  {
+    "headword": "ал-ма-й жат-ыр",
+    "translation": "он не берет"
+  },
+  {
+    "headword": "ал-ма-й жат-ыр-мыз",
+    "translation": "мы не берем"
+  },
+  {
+    "headword": "ал-ма-й жат-ыр-сыз",
+    "translation": "вы не берете"
+  },
+  {
+    "headword": "ал-ма-й жат-ыр",
+    "translation": "они не берут"
+  },
+  {
+    "headword": "ал-ар-ман",
+    "translation": "я беру, я (может быть) возьму"
+  },
+  {
+    "headword": "ал-ар-саң",
+    "translation": "ты берешь, ты (может быть) возьмешь"
+  },
+  {
+    "headword": "ал-ар",
+    "translation": "он берет, он (может быть) возьмет"
+  },
+  {
+    "headword": "ал-ар-мыз",
+    "translation": "мы берем, мы (может быть) возьмем"
+  },
+  {
+    "headword": "ал-ар-сыз",
+    "translation": "вы берете, вы (может быть) возьмете"
+  },
+  {
+    "headword": "ал-ар",
+    "translation": "они берут, они (может быть возьмут"
+  },
+  {
+    "headword": "ал-мас-пан",
+    "translation": "я не беру, я (может быть) не возьму"
+  },
+  {
+    "headword": "ал-мас-саң",
+    "translation": "ты не берешь, ты (может быть) не возьмешь"
+  },
+  {
+    "headword": "ал-мас",
+    "translation": "он не берет, он (может быть) не возьмет"
+  },
+  {
+    "headword": "ал-мас-пыз",
+    "translation": "мы не берем, мы (может быть) не возьмем"
+  },
+  {
+    "headword": "ал-мас-сыз",
+    "translation": "вы не берете, вы (может быть) не возьмете"
+  },
+  {
+    "headword": "ал-мас",
+    "translation": "они не берут, они (может быть) не возьмут"
+  },
+  {
+    "headword": "ал-а-жақ-пан",
+    "translation": "я возьму, я должен взять"
+  },
+  {
+    "headword": "ал-а-жақ-саң",
+    "translation": "ты возьмешь, ты должен взять"
+  },
+  {
+    "headword": "ал-а-жақ",
+    "translation": "он возьмет, он должен взять"
+  },
+  {
+    "headword": "ал-а-жақ-пыз",
+    "translation": "мы возьмем, мы должны взять"
+  },
+  {
+    "headword": "ал-а-жақ-сыз",
+    "translation": "вы возьмете, вы должны взять"
+  },
+  {
+    "headword": "ал-а-жақ",
+    "translation": "они возьмут, они должны взять"
+  },
+  {
+    "headword": "ал-ма-й-жақ-пан",
+    "translation": "я не возьму, я не должен взять"
+  },
+  {
+    "headword": "ал-ма-й-жақ-саң",
+    "translation": "ты не возьмешь, ты не должен взять"
+  },
+  {
+    "headword": "ал-ма-й-жақ",
+    "translation": "он не возьмет, он не должен взять"
+  },
+  {
+    "headword": "ал-ма-й-жақ-пыз",
+    "translation": "мы не возьмем, мы не должны взять"
+  },
+  {
+    "headword": "ал-ма-й-жақ-сыз",
+    "translation": "вы не возьмете, вы не должны взять"
+  },
+  {
+    "headword": "ал-ма-й-жақ",
+    "translation": "они не возьмут, они не должны взять"
+  },
+  {
+    "headword": "ал-ды-м",
+    "translation": "я взял"
+  },
+  {
+    "headword": "ал-ды-ң",
+    "translation": "ты взял"
+  },
+  {
+    "headword": "ал-ды",
+    "translation": "он взял"
+  },
+  {
+    "headword": "ал-ды-қ",
+    "translation": "мы взяли"
+  },
+  {
+    "headword": "ал-ды-ңыз",
+    "translation": "вы взяли"
+  },
+  {
+    "headword": "ал-ды",
+    "translation": "они взяли"
+  },
+  {
+    "headword": "ал-ма-ды-м",
+    "translation": "я не взял"
+  },
+  {
+    "headword": "ал-ма-ды-ң",
+    "translation": "ты не взял"
+  },
+  {
+    "headword": "ал-ма-ды",
+    "translation": "он не взял"
+  },
+  {
+    "headword": "ал-ма-ды-қ",
+    "translation": "мы не взяли"
+  },
+  {
+    "headword": "ал-ма-ды-ңыз",
+    "translation": "вы не взяли"
+  },
+  {
+    "headword": "ал-ма-ды",
+    "translation": "они не взяли"
+  },
+  {
+    "headword": "ал-ған-ман",
+    "translation": "я брал"
+  },
+  {
+    "headword": "ал-ған-саң",
+    "translation": "ты брал"
+  },
+  {
+    "headword": "ал-ған",
+    "translation": "он брал"
+  },
+  {
+    "headword": "ал-ған-мыз",
+    "translation": "мы брали"
+  },
+  {
+    "headword": "ал-ған-сыз",
+    "translation": "вы брали"
+  },
+  {
+    "headword": "ал-ған",
+    "translation": "они брали"
+  },
+  {
+    "headword": "ал-ма-ған-ман",
+    "translation": "я не брал"
+  },
+  {
+    "headword": "ал-ма-ған-саң",
+    "translation": "ты не брал"
+  },
+  {
+    "headword": "ал-ма-ған",
+    "translation": "он не брал"
+  },
+  {
+    "headword": "ал-ма-ған-мыз",
+    "translation": "мы не брали"
+  },
+  {
+    "headword": "ал-ма-ған-сыз",
+    "translation": "вы не брали"
+  },
+  {
+    "headword": "ал-ма-ған",
+    "translation": "они не брали"
+  },
+  {
+    "headword": "ал-ған-ым бар",
+    "translation": "я брал"
+  },
+  {
+    "headword": "ал-ған-ың бар",
+    "translation": "ты брал"
+  },
+  {
+    "headword": "ал-ған-ы бар",
+    "translation": "он брал"
+  },
+  {
+    "headword": "ал-ған-ымыз бар",
+    "translation": "мы брали"
+  },
+  {
+    "headword": "ал-ған-ыңыз бар",
+    "translation": "вы брали"
+  },
+  {
+    "headword": "ал-ған-ы бар",
+    "translation": "они брали"
+  },
+  {
+    "headword": "ал-ған-ым жоқ",
+    "translation": "я не брал"
+  },
+  {
+    "headword": "ал-ған-ың жоқ",
+    "translation": "ты не брал"
+  },
+  {
+    "headword": "ал-ған-ы жоқ",
+    "translation": "он не брал"
+  },
+  {
+    "headword": "ал-ған-ымыз жоқ",
+    "translation": "мы не брали"
+  },
+  {
+    "headword": "ал-ған-ыңыз жоқ",
+    "translation": "вы не брали"
+  },
+  {
+    "headword": "ал-ған-ы жоқ",
+    "translation": "они не брали"
+  }
+]
