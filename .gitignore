@@ -1,6 +1,8 @@
 .env
 pdfs/*.pdf
 out/pages/
+out/batches_vision/
+out/gemini_test_*.json
 __pycache__/
 *.pyc
 *.log

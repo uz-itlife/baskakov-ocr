@@ -5,13 +5,12 @@ which resolves cross-batch-boundary duplicates in favour of the fuller entry).
 
 Run after baskakov_pipeline.py has produced batch files.
 """
+import argparse
 import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-BATCHES_DIR = ROOT / "out" / "batches"
-OUT_PATH = ROOT / "baskakov_dictionary.jsonl"
 
 # Page headers look like "752 — А" or "— 48 —" (digits + dashes, optional letter).
 _PAGE_HEADER = re.compile(r"^[\d\s—–-]+[А-ЯA-Z]?[\d\s—–-]*$")
@@ -38,6 +37,16 @@ def is_junk(entry: dict) -> bool:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Merge batch JSON files into JSONL")
+    parser.add_argument("--batches-dir", default=str(ROOT / "out" / "batches"),
+                        help="directory with batch_*.json files")
+    parser.add_argument("--output", default=str(ROOT / "baskakov_dictionary.jsonl"),
+                        help="output .jsonl path")
+    args = parser.parse_args()
+
+    BATCHES_DIR = Path(args.batches_dir)
+    OUT_PATH = Path(args.output)
+
     batch_files = sorted(BATCHES_DIR.glob("batch_*.json"))
     if not batch_files:
         raise SystemExit(f"No batch files found in {BATCHES_DIR}")
@@ -64,6 +73,7 @@ def main() -> None:
             else:
                 seen[hw] = tr
 
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     with OUT_PATH.open("w", encoding="utf-8") as out:
         for hw, tr in seen.items():
             out.write(json.dumps({"headword": hw, "translation": tr}, ensure_ascii=False) + "\n")
